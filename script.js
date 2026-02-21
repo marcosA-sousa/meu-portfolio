@@ -40,3 +40,9 @@
         document.querySelectorAll('.card').forEach(card => {
             observer.observe(card);
         });
+
+        // Iniciar funções ao carregar
+        window.onload = () => {
+            type();
+            document.querySelectorAll('.card').forEach(card => observer.observe(card));
+        };
